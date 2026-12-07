@@ -9,5 +9,5 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      -name: print message
-       run: echo "Hello, World!."
+      - name: print message
+       run: echo "Hello, World!. This is a basic workflow."
