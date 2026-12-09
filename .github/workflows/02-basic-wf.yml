@@ -6,5 +6,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+        
       - name: print message
-        run: echo "Hello"
+        run: gh issue create -R elshikhmohammed/GitHub-Actions --title "I found a bug" --body "Nothing works"
+        env:
+            GH_TOKEN: ${{secrets.GITHUB_TOKEN}}
